@@ -1,0 +1,149 @@
+img {
+    margin-left: 60px;
+    border-radius: 15px;
+    margin-bottom: 70px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    height: 200px;
+}
+    
+.coupe{
+    margin-left: 2px;
+}
+
+.war{
+    margin-right: 70px
+}
+
+img:hover {
+    transform: scale(1.1);
+}
+
+.cle{
+    margin-right: 60px;
+}
+
+
+li {
+    list-style: none;
+    margin-bottom: 5px;
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+ul {
+    margin-bottom: 1px;
+}
+
+.g {
+    font-size: 30px;
+}
+
+.lista {
+    border: solid 1px black;
+    border-width: 10px;
+    border-radius: 10px;
+}
+
+
+
+.ver{
+    margin-left: 930px;
+}
+
+
+.mais{
+    border: solid 1px black;
+    width: 130px;
+    margin-top: 50px;
+    text-align: center;
+    border-radius: 50px;
+    font-size: 25px;
+    border-width: 2px;
+}
+
+a{
+    text-decoration: none;
+}
+
+.pp{
+    position: absolute;
+    margin-top: 206px;
+    left: 130px;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.pj{
+    position: absolute;
+    margin-top: 206px;
+    left: 370px;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.pv{
+    position: absolute;
+    margin-top: 206px;
+    left: 510px;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.ph{
+    position: absolute;
+    margin-top: 206px;
+    left: 740px;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.pt{
+    position: absolute;
+    margin-top: 206px;
+    left: 990px;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.pk{
+    position: absolute;
+    margin-top: 206px;
+    left: 155px;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.pl{
+    position: absolute;
+    margin-top: 206px;
+    left: 590px;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.po{
+    position: absolute;
+    margin-top: 206px;
+    left: 800px;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+.ps{
+    position: absolute;
+    margin-top: 206px;
+    left: 970px;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.pm{
+    position: absolute;
+    margin-top: 206px;
+    left: 550px;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.pb{
+    position: absolute;
+    margin-top: 206px;
+    left: 950px;
+    font-size: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
